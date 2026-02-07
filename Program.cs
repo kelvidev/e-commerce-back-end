@@ -2,7 +2,9 @@ using Microsoft.IdentityModel.JsonWebTokens;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
-
+using Microsoft.EntityFrameworkCore;
+using EcommerceApi.Data;
+using EcommerceApi.Services;
 var builder = WebApplication.CreateBuilder(args);
 
 // --- 1. CONFIGURATION FOR JWT ---
@@ -67,6 +69,7 @@ builder.Services.AddCors(options =>
 });
 
 builder.Services.AddControllers();
+builder.Services.AddScoped<IAdminService, AdminService>();
 builder.Services.AddEndpointsApiExplorer();
 
 // --- 2. ADD SWAGGER AUTH SUPPORT (Optional but helpful) ---
@@ -90,7 +93,12 @@ builder.Services.AddSwaggerGen(c =>
         new string[] { }
     }});
 });
+var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
 
+var serverVersion = new MySqlServerVersion(new Version(8, 0, 2)); 
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+    options.UseMySql(connectionString, serverVersion));
 var app = builder.Build();
 
 app.UseCors("AllowAll");

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kelvi\\Documents\\ecomerce\\back-end\\EcommerceApi\\EcommerceApi.csproj": {}
+    "C:\\Users\\kelvi\\Documents\\ecomerce\\EcommerceApi\\EcommerceApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kelvi\\Documents\\ecomerce\\back-end\\EcommerceApi\\EcommerceApi.csproj": {
+    "C:\\Users\\kelvi\\Documents\\ecomerce\\EcommerceApi\\EcommerceApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kelvi\\Documents\\ecomerce\\back-end\\EcommerceApi\\EcommerceApi.csproj",
+        "projectUniqueName": "C:\\Users\\kelvi\\Documents\\ecomerce\\EcommerceApi\\EcommerceApi.csproj",
         "projectName": "EcommerceApi",
-        "projectPath": "C:\\Users\\kelvi\\Documents\\ecomerce\\back-end\\EcommerceApi\\EcommerceApi.csproj",
+        "projectPath": "C:\\Users\\kelvi\\Documents\\ecomerce\\EcommerceApi\\EcommerceApi.csproj",
         "packagesPath": "C:\\Users\\kelvi\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kelvi\\Documents\\ecomerce\\back-end\\EcommerceApi\\obj\\",
+        "outputPath": "C:\\Users\\kelvi\\Documents\\ecomerce\\EcommerceApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\kelvi\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -47,9 +47,19 @@
               "target": "Package",
               "version": "[8.0.0, )"
             },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
             "MySqlConnector": {
               "target": "Package",
               "version": "[2.5.0, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[8.0.0, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
